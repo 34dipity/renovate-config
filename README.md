@@ -1,11 +1,11 @@
 # Renovate-config
 
-Shared Renovate policy for P4suta repositories.
+Shared Renovate policy for 34dipity repositories.
 
 ## Installation
 
 ```sh
-git clone https://github.com/P4suta/renovate-config.git
+git clone https://github.com/34dipity/renovate-config.git
 cd renovate-config
 ```
 
@@ -13,7 +13,7 @@ cd renovate-config
 
 ```json
 {
-  "extends": ["github>P4suta/renovate-config"]
+  "extends": ["github>34dipity/renovate-config"]
 }
 ```
 
