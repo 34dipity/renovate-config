@@ -13,7 +13,7 @@ To extend the same preset explicitly, add the following to that repository's `re
 
 ```json
 {
-  "extends": ["github>P4suta/renovate-config"]
+  "extends": ["github>34dipity/renovate-config"]
 }
 ```
 

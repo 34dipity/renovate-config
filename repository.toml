@@ -1,13 +1,13 @@
 name = "renovate-config"
-summary = "Shared Renovate policy for P4suta repositories"
+summary = "Shared Renovate policy for 34dipity repositories"
 install = """
-git clone https://github.com/P4suta/renovate-config.git
+git clone https://github.com/34dipity/renovate-config.git
 cd renovate-config
 """
 usage_language = "json"
 usage = '''
 {
-  "extends": ["github>P4suta/renovate-config"]
+  "extends": ["github>34dipity/renovate-config"]
 }
 '''
 documentation_index = true
