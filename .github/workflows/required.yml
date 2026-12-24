@@ -1,12 +1,14 @@
 ---
-# The one status check branch protection requires,
-# named the same in every P4suta repository.
 # No other check runs on pull requests here,
 # so the job has nothing to wait for.
 name: required
 
 on:
   pull_request:
+
+concurrency:
+  group: required-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions: {}
 
